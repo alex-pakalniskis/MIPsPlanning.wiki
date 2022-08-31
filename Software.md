@@ -1,8 +1,16 @@
 ## Kubernetes
-* https://kubernetes.io/docs/home/
-### k0s
+### Overview
+* https://kubernetes.io/docs/concepts/overview/
+### Tutorials
+* https://kubernetes.io/docs/tutorials/
+### Distributions
+#### k0s
+The Kubernetes distribution used in [GraphOps LaunchPad](#graphops-launchpad)
 * https://docs.k0sproject.io/
-### Launchpad
+### Other
+#### Kubernetes playground for learning
+* https://killercoda.com/playgrounds/scenario/kubernetes
+#### GraphOps Launchpad
 * https://github.com/graphops/launchpad-starter
 * https://github.com/graphops/launchpad-core
 
