@@ -1,0 +1,1 @@
+* https://thegraph.com/docs/en/network/indexing/
