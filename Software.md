@@ -29,5 +29,6 @@ The Kubernetes distribution used in [GraphOps LaunchPad](#graphops-launchpad)
 * https://artifacthub.io/packages/helm/bitnami/grafana
 * https://artifacthub.io/packages/helm/bitnami/grafana-operator
 
-
+#### Other examples
+* https://github.com/stakewise/helm-charts/tree/main/charts/
 
